@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Учебный портал — пример курса</title>
+<meta name="description" content="Прототип учебного портала: программа курса, уроки, тест, прогресс.">
+<link rel="stylesheet" href="../style.css">
+<style>
+.lesson-nav{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0 0}
+.lesson-nav a{font-size:15px}
+.task{border:1px solid #e3e6ea;border-radius:12px;padding:16px 18px;background:#fff;margin:18px 0}
+.task h3{margin:0 0 8px;font-size:16px}
+.q{border:1px solid #e3e6ea;border-radius:12px;padding:16px 18px;background:#fff;margin:14px 0}
+.q b{display:block;margin-bottom:10px}
+.q button{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #cfd6dd;
+  border-radius:9px;background:#fbfaf7;font:inherit;cursor:pointer}
+.q button:hover{border-color:#b07d24}
+.q .ok{border-color:#2e7d32;background:#eef7ee}
+.q .no{border-color:#b3261e;background:#fdeeee}
+.q .why{margin-top:10px;color:#5b6673;font-size:15px;display:none}
+.progress{font-variant-numeric:tabular-nums;color:#5b6673;font-size:15px}
+.sert{border:1px solid #b07d24;border-radius:14px;padding:28px;background:#fff;text-align:center;margin:24px 0}
+.sert .n{font:700 22px/1.3 Georgia,serif;margin:6px 0}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;background:#f4f6f8;color:#5b6673;font-size:13px}
+</style></head><body><div class="wrap">
+<div class="top"><a class="brand" href="index.html">учебный портал · пример</a><a href="index.html">все курсы</a></div>
+<p class="kicker">Учебный портал · прототип</p>
+<h1>Пример курса заказчика</h1>
+<p class="lead">Так выглядит портал, в который вы загружаете свои уроки. <strong>Цель курса:</strong> Сотрудник после курса умеет делать работу по регламенту и объясняет, почему именно так.</p>
+<h2>Программа</h2>
+<div class="grid two"><div class="card"><h3>Зачем этот урок и что вы сможете после</h3><p>Урок 1-1 · 12 минут</p><div class="p"><a href="1-1-x.html">открыть урок →</a></div></div><div class="card"><h3>Проверка: три вопроса по уроку</h3><p>Урок 1-2 · 8 минут</p><div class="p"><a href="1-2-x.html">открыть урок →</a></div></div></div>
+<h2>Как это работает у сотрудника</h2>
+<ol>
+<li>Открывает урок, читает цель и разбор.</li>
+<li>Делает задание — с критериями приёмки, чтобы проверка не была вкусовой.</li>
+<li>Проходит тест: три вопроса, разбор после каждого ответа.</li>
+<li>Когда урок пройден — получает отметку. Документ об обучении выдаёт заказчик, если у него есть на это право: мы таких документов не изготавливаем.</li>
+</ol>
+<h2>Чего в прототипе нет</h2>
+<ul>
+<li>аккаунтов и ролей: один сотрудник = один браузер, прогресс в localStorage;</li>
+<li>реестра обученных и выгрузки на портал Минтруда — это интеграция с внешней системой;</li>
+<li>аналитики: кто когда заходил и сколько времени провёл.</li>
+</ul>
+<p class="honest">Это макет, чтобы согласовать вид и структуру. Настоящий портал собирается на сервере: аккаунты, назначение курсов, отчёты по сотрудникам. Документы об обучении — дело площадки заказчика, а не наше.</p>
+<footer>Прототип на статическом HTML · прогресс хранится в браузере · реальные аккаунты и реестр — на сервере · <a href="https://t.me/vector8d">написать нам</a></footer>
+</div></body></html>

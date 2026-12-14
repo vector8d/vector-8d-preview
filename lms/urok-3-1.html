@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Выкуп — это число отправок, а не процент — урок</title>
+<meta name="description" content="Выкуп 95 % — это 1,05 отправки на проданную единицу. Выкуп 90 % — 1,11. Одежда при выкупе 45 % — 2,22 отправки: логистика платится дважды и больше.">
+<meta property="og:title" content="Выкуп — это число отправок, а не процент — урок">
+<meta property="og:description" content="Выкуп 95 % — это 1,05 отправки на проданную единицу. Выкуп 90 % — 1,11. Одежда при выкупе 45 % — 2,22 отправки: логистика платится дважды и больше.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181d'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23e9b44c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="brand" href="../index.html">vector-8d · учим числами</a><div class="langs"><a href="../index.html" hreflang="ru" aria-current="page">Русский</a><a href="../en/index.html" hreflang="en">English</a></div></div>
+<p class="tag">Экономика · урок 3-1 · 10 минут</p>
+<h1>Выкуп — это число отправок, а не процент</h1>
+<h2>Подумайте</h2>
+<p class="think">Выкуп у вас 45 %. Сколько раз логистика платится, чтобы одна единица товара осталась у покупателя?</p>
+<h2>Число и разбор</h2>
+<p>Выкуп 95 % — это 1,05 отправки на проданную единицу. Выкуп 90 % — 1,11. Одежда при выкупе 45 % — 2,22 отправки: логистика платится дважды и больше.</p><p>Поэтому «процент выкупа» и «сколько стоит логистика» — одно и то же число с разных сторон. Считать надо в отправках.</p>
+<div class="flip" onclick="this.classList.toggle('open')">
+<div class="front">Отправки на продажу — нажмите, чтобы раскрыть</div>
+<div class="back">1 / доля выкупа. Выкуп 45 % даёт 2,22 отправки: часть посылок возвращается и оплачивается повторно.</div>
+</div>
+<h2>Проверьте себя</h2>
+<div class="q" data-right="2"><b>1. Сколько отправок на проданную единицу при выкупе 45 %?</b><button>1,05</button><button>1,45</button><button>2,22</button><div class="why">1 / 0,45 = 2,22 — логистика платится чаще, чем происходит продажа.</div></div><div class="q" data-right="0"><b>2. Зачем переводить выкуп в отправки?</b><button>Чтобы честно посчитать логистику</button><button>Чтобы округлить процент</button><button>Чтобы сравнить с конкурентом</button><div class="why">В отправках видно реальную стоимость доставки на одну продажу.</div></div>
+<h2>Обсудите</h2>
+<p class="think">Какая статья у вас «съедает» больше, чем вы думали: закупка, доставка или возвраты?</p>
+<textarea placeholder="Ваш ответ — он не оценивается, но курс без него не закрывается"></textarea>
+<h2>Задание</h2>
+<div class="task"><p>Переведите свой процент выкупа в отправки и посчитайте, во сколько раз логистика дороже «номинальной». Результат — числом.</p><p class="muted">Критерий приёмки: результат выражен числом и получен из ваших данных.</p></div>
+<div class="summary"><h2>Что запомнить</h2><ul><li>Выкуп 45 % — это 2,22 отправки, а не «почти половина».</li><li>Логистику считают в отправках, иначе она прячется.</li><li>Снижение себестоимости до 4 800 ₽ дало +49 500 ₽ прибыли — в 1,5 раза.</li></ul></div>
+<p class="muted" id="p">урок не отмечен</p>
+<p><button class="btn" onclick="done('3-1')">Отметить урок пройденным</button> <a class="btn" href="urok-3-2.html">Следующий урок →</a></p>
+
+<footer>vector-8d · разборы, расчёты и уроки под задачу · <a href="https://t.me/vector8d">написать</a></footer>
+</div>
+<script>var ids=['3-1', '3-2'];
+function done(id){localStorage.setItem('u_'+id,'1');mark();}
+function mark(){var n=ids.filter(function(i){return localStorage.getItem('u_'+i)}).length;document.getElementById('p').textContent='пройдено '+n+' из '+ids.length;}
+document.querySelectorAll('.q').forEach(function(q){var right=+q.dataset.right, answered=false;q.querySelectorAll('button').forEach(function(b,i){b.onclick=function(){if(answered)return;answered=true;q.querySelectorAll('button').forEach(function(x,j){x.classList.toggle('ok', j===right); x.classList.toggle('no', i===j && j!==right);});q.querySelector('.why').style.display='block';};});});
+mark();</script>
+</body>
+</html>

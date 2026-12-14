@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТЗ на курс — форма: 22 поля, после которых можно писать урок</title>
+<meta name="description" content="Техническое задание на заказной курс: кому, зачем, что умеет после, материалы, запреты, объём и приёмка. Форма заполняется на сайте и копируется в сообщение.">
+<meta property="og:title" content="ТЗ на курс — форма: 22 поля, после которых можно писать урок">
+<meta property="og:description" content="Техническое задание на заказной курс: кому, зачем, что умеет после, материалы, запреты, объём и приёмка. Форма заполняется на сайте и копируется в сообщение.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181d'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23e9b44c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="ru" href="https://vector8d.github.io/vector-8d-preview/">
+<link rel="alternate" hreflang="en" href="https://vector8d.github.io/vector-8d-preview/en/">
+<link rel="alternate" hreflang="x-default" href="https://vector8d.github.io/vector-8d-preview/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="brand" href="../index.html">vector-8d · учим числами</a><div class="langs"><a href="../index.html" hreflang="ru" aria-current="page">Русский</a><a href="../en/index.html" hreflang="en">English</a></div></div>
+<p class="kicker">Разработка курса · ТЗ</p>
+<h1>ТЗ на курс: 22 поля до первого урока</h1>
+<p class="lead">Курс начинается не с программы, а с ТЗ. Здесь — все поля, без которых урок не написать:
+<strong>одно поле закрывает один вопрос</strong>, который иначе придёт в переписке. Заполнить можно
+самому или отдать нам: пришлите что есть — мы напишем черновик, вы правите.</p>
+
+<h2>Три пути</h2>
+<ul>
+<li><strong>Заполняете сами.</strong> Форма ниже, ответы складываются в текст кнопкой «Собрать ТЗ». Это и есть ТЗ:
+его можно отправить нам в телеграм. Быстро, но оценочных ответов при таком пути меньше: на письме люди
+отвечают фактами, а не мнением.</li>
+<li><strong>Пишем мы, вы правите.</strong> Пришлите материалы из поля 12 и адрес — вернём черновик ТЗ
+с вопросами там, где данных нет.</li>
+<li><strong>Разговор голосом.</strong> Мы идём по блокам, спрашиваем, заполняем сами и присылаем вам
+на сверку: «всё ли правильно услышал». Поля с пометкой <span class="tz-live">лучше голосом</span> — как раз
+для этого пути.</li>
+</ul>
+<p class="muted">Почему пометка: в брифе из разобранного нами курса по SMM 34 вопроса, и девять из них — оценки
+(«что нравится», «чего не было»); анкетой они не берутся: письменный ответ даёт факты, а решения делаются
+из оценок. Поэтому «лучше голосом» — не про лень, а про то, где письменный ответ теряет смысл.</p>
+<p class="muted">ТЗ пишется до оплаты. Если после ТЗ вы решите не заказывать курс, у вас останется
+документ, по которому можно сделать курс у кого угодно: он не про нас, он про ваш курс.</p>
+
+<h2>Форма</h2>
+<p class="muted">У каждого поля — что изменится в уроке, если поля нет. Обязательных полей нет: пустое поле
+значит «этого у нас нет», и тогда в уроке на этом месте будет ⚪ и вопрос, а не догадка. Но если пусто
+половина — курс получится из пересказа, а не из вашей практики. Два правила: ответ «ничего не пробовали»
+и «аналогов нет» не принимается — это «не считали», и мы уточним; и «принято» без критерия не считается
+приёмкой.</p>
+
+<h3 class="tz-group">Паспорт ТЗ</h3>
+<p class="muted">Три строки, чтобы правки не спорили с формой: кто заказчик, кто отвечает и какая это версия.</p>
+<div class="tz-field"><label for="tz-customer"><span class="tz-num">1.</span>Заказчик</label><p class="tz-hint">Компания и подразделение. От этого зависит, чьими словами писать примеры.</p><input type="text" id="tz-customer" name="customer" data-tz="customer" data-label="1. Заказчик"></div>
+<div class="tz-field"><label for="tz-owner"><span class="tz-num">2.</span>Кто заполнил и как связаться</label><p class="tz-hint">Имя, роль, контакт и кто отвечает на вопросы по фактам. Один человек, не отдел.</p><input type="text" id="tz-owner" name="owner" data-tz="owner" data-label="2. Кто заполнил и как связаться"></div>
+<div class="tz-field"><label for="tz-version"><span class="tz-num">3.</span>Версия и дата</label><p class="tz-hint">Правка ТЗ — новая версия. Иначе через месяц спорят, чья форма была в работе.</p><input type="text" id="tz-version" name="version" data-tz="version" data-label="3. Версия и дата"></div>
+<h3 class="tz-group">Что должно измениться</h3>
+<p class="muted">Цель стоит до оценок — она критерий для них. Сначала решаем, что должно измениться, и только потом спрашиваем «что вам нравилось раньше»: иначе ответы превращаются в список симпатий.</p>
+<div class="tz-field"><label for="tz-goal"><span class="tz-num">4.</span>Зачем курс компании: какая работа изменится и как это заметят<span class="tz-live">лучше голосом</span></label><p class="tz-hint">Не «повысить квалификацию», а что перестанет ломаться. Цель в числе и сроке: сколько и когда.</p><textarea id="tz-goal" name="goal" data-tz="goal" data-label="4. Зачем курс компании: какая работа изменится и как это заметят" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-outcomes"><span class="tz-num">5.</span>Что человек умеет после — 3–7 действий, каждое с проверкой</label><p class="tz-hint">Глагол и результат: «считает», «отличает», «проверяет». «Понимает» и «знает» не годятся: их нельзя проверить.</p><textarea id="tz-outcomes" name="outcomes" data-tz="outcomes" data-label="5. Что человек умеет после — 3–7 действий, каждое с проверкой" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-scope"><span class="tz-num">6.</span>Тема и границы: что входит, что намеренно не входит</label><p class="tz-hint">Без границ урок расползается на соседние темы. «Не входит» — такая же часть ТЗ, как «входит».</p><textarea id="tz-scope" name="scope" data-tz="scope" data-label="6. Тема и границы: что входит, что намеренно не входит" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-order"><span class="tz-num">7.</span>Рабочее название и порядок: сколько уроков и что за чем</label><p class="tz-hint">Черновик программы. Порядок нужен, чтобы первый урок не требовал того, что будет в третьем.</p><textarea id="tz-order" name="order" data-tz="order" data-label="7. Рабочее название и порядок: сколько уроков и что за чем" rows="3"></textarea></div>
+<h3 class="tz-group">Кто учится</h3>
+<p class="muted">Без этих двух полей урок пишется «для всех»: примеры из учебника вместо вашей практики, задания без предмета.</p>
+<div class="tz-field"><label for="tz-audience"><span class="tz-num">8.</span>Аудитория: роль, опыт, инструменты, сколько человек</label><p class="tz-hint">Урок обращается к конкретному человеку. Из этого поля берутся примеры, единицы и глубина.</p><textarea id="tz-audience" name="audience" data-tz="audience" data-label="8. Аудитория: роль, опыт, инструменты, сколько человек" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-current"><span class="tz-num">9.</span>Что человек делает сейчас — и где спотыкается</label><p class="tz-hint">Настоящий процесс, а не идеальный. Из этого поля берётся задание и точка «до / после».</p><textarea id="tz-current" name="current" data-tz="current" data-label="9. Что человек делает сейчас — и где спотыкается" rows="3"></textarea></div>
+<h3 class="tz-group">Что уже было</h3>
+<p class="muted">Два оценочных поля: их берут разговором, а не анкетой. Курс, который повторяет прошлую неудачу, не приживётся так же, как она.</p>
+<div class="tz-field"><label for="tz-experience"><span class="tz-num">10.</span>Опыт: что уже пробовали учить и что не прижилось<span class="tz-live">лучше голосом</span></label><p class="tz-hint">Прошлые курсы, инструктажи, наставничество: что получилось, что нет и почему. Ответ «ничего не пробовали» — это не факт, а «не считали»: мы уточним.</p><textarea id="tz-experience" name="experience" data-tz="experience" data-label="10. Опыт: что уже пробовали учить и что не прижилось" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-analogues"><span class="tz-num">11.</span>Что есть у других: какие курсы сотрудники проходили, что нравилось и что нет<span class="tz-live">лучше голосом</span></label><p class="tz-hint">Не рейтинг конкурентов, а ваш опыт: по каким курсам учились, чем они не подошли. «Аналогов нет» не принимается — значит не сравнивали.</p><textarea id="tz-analogues" name="analogues" data-tz="analogues" data-label="11. Что есть у других: какие курсы сотрудники проходили, что нравилось и что нет" rows="3"></textarea></div>
+<h3 class="tz-group">Из чего писать</h3>
+<p class="muted">Урок без источника — пересказ. Эти пять полей решают, будет в уроке число или догадка, и на чьём языке он говорит.</p>
+<div class="tz-field"><label for="tz-materials"><span class="tz-num">12.</span>Какие материалы есть: регламенты, записи, переписка, выгрузки</label><p class="tz-hint">Ссылки, папки, даты и версии. Если материалов нет — честно «нет»: тогда курс будет про то, как описать процесс, а не про процесс.</p><textarea id="tz-materials" name="materials" data-tz="materials" data-label="12. Какие материалы есть: регламенты, записи, переписка, выгрузки" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-glossary"><span class="tz-num">13.</span>Словарь: как у вас называют вещи</label><p class="tz-hint">Термины, сокращения, фирменные названия; что говорить нельзя. Урок, который говорит не вашими словами, сотрудник читает как чужой.</p><textarea id="tz-glossary" name="glossary" data-tz="glossary" data-label="13. Словарь: как у вас называют вещи" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-norms"><span class="tz-num">14.</span>Нормы и пороги: какие числа считать нормой и откуда они</label><p class="tz-hint">Это поле чаще всего забывают. Без него урок называет число, но не говорит, много это или мало.</p><textarea id="tz-norms" name="norms" data-tz="norms" data-label="14. Нормы и пороги: какие числа считать нормой и откуда они" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-expert"><span class="tz-num">15.</span>Эксперт: кто подтверждает факты, сколько времени даёт, как быстро отвечает</label><p class="tz-hint">Материалы устаревают и противоречат друг другу. Нужен человек с именем и часами, а не «коллеги подскажут».</p><textarea id="tz-expert" name="expert" data-tz="expert" data-label="15. Эксперт: кто подтверждает факты, сколько времени даёт, как быстро отвечает" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-sample"><span class="tz-num">16.</span>Образец результата: как выглядит «надо» и «не надо»</label><p class="tz-hint">Один хороший пример экономит три круга правок. Плохой — тоже: он показывает, чего не делать.</p><textarea id="tz-sample" name="sample" data-tz="sample" data-label="16. Образец результата: как выглядит «надо» и «не надо»" rows="3"></textarea></div>
+<h3 class="tz-group">Границы</h3>
+<p class="muted">Курс публикуется и живёт без нас. Два поля отвечают за то, что он не навредит и не пообещает лишнего.</p>
+<div class="tz-field"><label for="tz-secret"><span class="tz-num">17.</span>Что нельзя показывать<span class="tz-live">лучше голосом</span></label><p class="tz-hint">Персональные данные, чужие клиенты, коммерческая тайна, цены поставщиков, скриншоты чужих кабинетов. И что можно обобщить — это тоже нужно сказать.</p><textarea id="tz-secret" name="secret" data-tz="secret" data-label="17. Что нельзя показывать" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-forbidden"><span class="tz-num">18.</span>Чего не должно быть в курсе</label><p class="tz-hint">Обещания, выводы вне вашей ответственности, критика по именам. Урок нельзя «убрать потом»: он уже у сотрудника.</p><textarea id="tz-forbidden" name="forbidden" data-tz="forbidden" data-label="18. Чего не должно быть в курсе" rows="3"></textarea></div>
+<h3 class="tz-group">Люди и приёмка</h3>
+<p class="muted">Четыре поля, без которых работа не кончается: что и когда сдать, кто говорит «принято», кто ещё смотрит и по какому числу через две недели видно, что стало лучше.</p>
+<div class="tz-field"><label for="tz-volume"><span class="tz-num">19.</span>Объём, срок, формат</label><p class="tz-hint">Уроки, часы, дата, носитель (HTML / PDF / SCORM), платформа, язык, обращение «ты» или «вы».</p><textarea id="tz-volume" name="volume" data-tz="volume" data-label="19. Объём, срок, формат" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-acceptor"><span class="tz-num">20.</span>Кто принимает работу и что значит «принято»</label><p class="tz-hint">Имя, чек-лист приёмки и сколько кругов правок. «Принято» без критерия — это «вроде нормально».</p><textarea id="tz-acceptor" name="acceptor" data-tz="acceptor" data-label="20. Кто принимает работу и что значит «принято»" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-approvers"><span class="tz-num">21.</span>Кто ещё смотрит курс: руководитель, HR, юрист, служба безопасности<span class="tz-live">лучше голосом</span></label><p class="tz-hint">Чьё «нет» останавливает и по каким вопросам. Канал и время, когда можно спрашивать.</p><textarea id="tz-approvers" name="approvers" data-tz="approvers" data-label="21. Кто ещё смотрит курс: руководитель, HR, юрист, служба безопасности" rows="3"></textarea></div>
+<div class="tz-field"><label for="tz-measure"><span class="tz-num">22.</span>Чем измеряется результат: база, цель, срок, провал</label><p class="tz-hint">База — сколько сейчас; цель — сколько должно стать; срок — когда смотрим. Метрика без базы и срока превращается в перечень работ: «курс создан» — это отчёт, а не результат.</p><textarea id="tz-measure" name="measure" data-tz="measure" data-label="22. Чем измеряется результат: база, цель, срок, провал" rows="3"></textarea></div>
+<h2>Собрать ТЗ в текст</h2>
+<p>Кнопка складывает ответы в один текст с той же нумерацией. Скопируйте его и пришлите в телеграм — или сохраните себе: это и есть ТЗ.</p>
+<p><button class="btn primary" type="button" id="tz-make">Собрать ТЗ</button> <button class="btn" type="button" id="tz-copy">Скопировать текст</button></p>
+<textarea class="tz-out" id="tz-out" rows="12" readonly placeholder="Здесь появится текст ТЗ — после кнопки «Собрать ТЗ»."></textarea>
+<h2>Стандарт урока, который не спрашивается</h2>
+<p>Часть решений — наша методика, а не вопрос к вам. Она уже стоит в цене, менять её не нужно
+(и не надо повторять её в ТЗ):</p>
+<ul>
+<li><strong>один урок — одно число</strong>, которое сотрудник считает сам;</li>
+<li>текст 1 500–2 500 слов, ритм: «подумайте» → число и разбор → «проверьте себя» → «обсудите» → задание → «что запомнить»;</li>
+<li>задание на реальном предмете сотрудника с критерием приёмки, а не «обсудите в комментариях»;</li>
+<li>тест с разбором после ответа: не «верно / неверно», а почему;</li>
+<li>выдача: HTML для портала, PDF на печать, исходник в вашей папке; SCORM — по запросу;</li>
+<li>20–30 минут на урок, включая задание.</li>
+</ul>
+<p>Если нужен другой ритм или другой носитель — это поле 19, «объём и формат», а не отдельный разговор.</p>
+
+<h2>Что дальше</h2>
+<ol>
+<li>Соберите ТЗ кнопкой ниже и пришлите в телеграм — или пришлите материалы и адрес.</li>
+<li>Мы отвечаем: какие поля закрыты, какие нет, и что будет с курсом, если поле так и останется пустым.</li>
+<li>Сверка: заполненное ТЗ уходит вам с вопросом «всё ли правильно услышал». Правите вы — одна версия, один владелец.</li>
+<li>Согласуем один урок как пробу — по нему видно, годится ли курс, до оплаты программы.</li>
+</ol>
+<p>Посмотреть, как выглядит заполненное ТЗ на настоящем курсе, — <a href="forma-tz-primer.html">пример
+на нашем курсе «Карточка товара»</a>. Условия и цена — <a href="uroki-dlya-personala.html">на странице
+разработки курса</a>.</p>
+
+<footer>vector-8d · разборы, расчёты и уроки под задачу · <a href="https://t.me/vector8d">написать</a></footer>
+</div>
+<script>(function(){
+  var fields = document.querySelectorAll('[data-tz]');
+  var out = document.getElementById('tz-out');
+  function build(){
+    var lines = ['ТЗ на курс'];
+    for (var i = 0; i < fields.length; i++) {
+      var el = fields[i];
+      var v = (el.value || '').trim();
+      lines.push('');
+      lines.push(el.dataset.label + ': ' + (v || '— не заполнено'));
+    }
+    out.value = lines.join('\n');
+  }
+  document.getElementById('tz-make').addEventListener('click', build);
+  document.getElementById('tz-copy').addEventListener('click', function(){
+    if (!out.value) build();
+    var ok = false;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(out.value);
+      ok = true;
+    } else {
+      out.focus(); out.select();
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    }
+    var b = document.getElementById('tz-copy');
+    var t = b.textContent;
+    b.textContent = ok ? 'Скопировано' : 'Выделите и скопируйте вручную';
+    setTimeout(function(){ b.textContent = t; }, 1800);
+  });
+})();</script>
+</body>
+</html>

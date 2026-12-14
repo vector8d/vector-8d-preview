@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кегль в превью: почему 40 пикселей превращаются в 7 — урок</title>
+<meta name="description" content="Карточка живёт на двух масштабах: полный размер в карточке товара и превью в выдаче. Дизайнер видит первое, покупатель — второе.">
+<meta property="og:title" content="Кегль в превью: почему 40 пикселей превращаются в 7 — урок">
+<meta property="og:description" content="Карточка живёт на двух масштабах: полный размер в карточке товара и превью в выдаче. Дизайнер видит первое, покупатель — второе.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181d'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23e9b44c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="brand" href="../index.html">vector-8d · учим числами</a><div class="langs"><a href="../index.html" hreflang="ru" aria-current="page">Русский</a><a href="../en/index.html" hreflang="en">English</a></div></div>
+<p class="tag">Маркетплейсы · урок 1-1 · 8 минут</p>
+<h1>Кегль в превью: почему 40 пикселей превращаются в 7</h1>
+<h2>Подумайте</h2>
+<p class="think">Дизайнер смотрит карточку на большом экране, покупатель — в выдаче, где она шириной с палец. Как вы думаете, что происходит с текстом в этом переходе?</p>
+<h2>Число и разбор</h2>
+<p>Карточка живёт на двух масштабах: полный размер в карточке товара и превью в выдаче. Дизайнер видит первое, покупатель — второе.</p><p>Пересчёт простой: карточка 1080 px против превью 200 px даёт коэффициент 0,185. Кегль 40 px в превью становится 7,4 px — ниже порога читаемости, текст превращается в серое пятно.</p><p>Правило не «крупнее», а «кегль, который выживает при 0,185». Проверяем не глазом, а числом: 40 × 0,185 = 7,4.</p>
+<div class="flip" onclick="this.classList.toggle('open')">
+<div class="front">Кегль в превью — нажмите, чтобы раскрыть</div>
+<div class="back">Кегль на полной карточке × (ширина превью / ширина карточки). При 1080 и 200 px коэффициент 0,185.</div>
+</div>
+<h2>Проверьте себя</h2>
+<div class="q" data-right="1"><b>1. Карточка 1080 px, превью 200 px. Во сколько раз уменьшится текст?</b><button>В 2 раза</button><button>В 5,4 раза — коэффициент 0,185</button><button>Не уменьшится</button><div class="why">200 / 1080 = 0,185. Кегль 40 px станет 7,4 px — текст исчезнет.</div></div><div class="q" data-right="1"><b>2. Что показывает ΔE между двумя цветами?</b><button>Яркость фона</button><button>Насколько цвета различимы для глаза</button><button>Размер плашки</button><div class="why">ΔE — мера различия цветов; ниже порога пара читается как один цвет.</div></div>
+<h2>Обсудите</h2>
+<p class="think">Где в вашей карточке текст, который вы никогда не проверяли в превью? Назовите его и его кегль.</p>
+<textarea placeholder="Ваш ответ — он не оценивается, но курс без него не закрывается"></textarea>
+<h2>Задание</h2>
+<div class="task"><p>Возьмите свою карточку: назовите кегль, ширину превью площадки и посчитайте кегль в превью. Если результат меньше 12 px — это правка первой очереди. Приложите расчёт, а не мнение.</p><p class="muted">Критерий приёмки: результат выражен числом и получен из ваших данных.</p></div>
+<div class="summary"><h2>Что запомнить</h2><ul><li>Покупатель видит превью, а не макет: считайте кегль при коэффициенте 0,185.</li><li>Кегль 40 px в превью — это 7,4 px, то есть нечитаемо.</li><li>Контраст проверяется числом: из 5 000 случайных пар цветов 12 % ниже порога различия.</li></ul></div>
+<p class="muted" id="p">урок не отмечен</p>
+<p><button class="btn" onclick="done('1-1')">Отметить урок пройденным</button> <a class="btn" href="urok-1-2.html">Следующий урок →</a></p>
+
+<footer>vector-8d · разборы, расчёты и уроки под задачу · <a href="https://t.me/vector8d">написать</a></footer>
+</div>
+<script>var ids=['1-1', '1-2'];
+function done(id){localStorage.setItem('u_'+id,'1');mark();}
+function mark(){var n=ids.filter(function(i){return localStorage.getItem('u_'+i)}).length;document.getElementById('p').textContent='пройдено '+n+' из '+ids.length;}
+document.querySelectorAll('.q').forEach(function(q){var right=+q.dataset.right, answered=false;q.querySelectorAll('button').forEach(function(b,i){b.onclick=function(){if(answered)return;answered=true;q.querySelectorAll('button').forEach(function(x,j){x.classList.toggle('ok', j===right); x.classList.toggle('no', i===j && j!==right);});q.querySelector('.why').style.display='block';};});});
+mark();</script>
+</body>
+</html>

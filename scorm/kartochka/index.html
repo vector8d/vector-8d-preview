@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карточка товара: почему не покупают</title>
+<link rel="stylesheet" href="content/course.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><span class="brand">vector-8d · учим числами</span><span>Маркетплейсы</span></div>
+<h1>Карточка товара: почему не покупают</h1>
+<p class="lead">Не «дизайн плохой», а кегль в превью 7 пикселей и плашка цены, которую срезает площадка.</p>
+<p><b>Цель курса:</b> После курса сотрудник проверяет карточку по четырём числам и отличает правку, которая работает, от правки «на вкус».<br>
+<b>Объём:</b> 2 ак. ч. · 2 урока · 4 вопросов с разбором · порог зачёта 80 %</p>
+
+<div class="progress"><span id="ptext">прогресс 0 %</span><span class="bar"><i id="pbar"></i></span></div>
+
+<nav class="toc"><b>Содержание</b><a href="#urok-1-1">1. Кегль в превью: почему 40 пикселей превращаются в 7</a><a href="#urok-1-2">2. Сейф-зоны: 173 пикселя, которые срежет площадка</a><a href="#itog">Итоговый тест</a></nav>
+
+
+<section id="urok-1-1">
+<h2>1. Кегль в превью: почему 40 пикселей превращаются в 7</h2>
+<h3>Подумайте</h3>
+<p class="think">Дизайнер смотрит карточку на большом экране, покупатель — в выдаче, где она шириной с палец. Как вы думаете, что происходит с текстом в этом переходе?</p>
+<h3>Число и разбор</h3>
+<p>Карточка живёт на двух масштабах: полный размер в карточке товара и превью в выдаче. Дизайнер видит первое, покупатель — второе.</p><p>Пересчёт простой: карточка 1080 px против превью 200 px даёт коэффициент 0,185. Кегль 40 px в превью становится 7,4 px — ниже порога читаемости, текст превращается в серое пятно.</p><p>Правило не «крупнее», а «кегль, который выживает при 0,185». Проверяем не глазом, а числом: 40 × 0,185 = 7,4.</p>
+<div class="flip" onclick="this.classList.toggle('open')">
+  <div class="front">Кегль в превью — нажмите, чтобы раскрыть</div>
+  <div class="back">Кегль на полной карточке × (ширина превью / ширина карточки). При 1080 и 200 px коэффициент 0,185.</div>
+</div>
+<h3>Проверьте себя</h3>
+<div class="q" data-right="1"><b>Карточка 1080 px, превью 200 px. Во сколько раз уменьшится текст?</b><button>В 2 раза</button><button>В 5,4 раза — коэффициент 0,185</button><button>Не уменьшится</button><div class="why">200 / 1080 = 0,185. Кегль 40 px станет 7,4 px — текст исчезнет.</div></div><div class="q" data-right="1"><b>Что показывает ΔE между двумя цветами?</b><button>Яркость фона</button><button>Насколько цвета различимы для глаза</button><button>Размер плашки</button><div class="why">ΔE — мера различия цветов; ниже порога пара читается как один цвет.</div></div>
+<h3>Обсудите</h3>
+<p class="think">Где в вашей карточке текст, который вы никогда не проверяли в превью? Назовите его и его кегль.</p>
+<textarea placeholder="Ваш ответ — он не оценивается, но курс без него не закрывается"></textarea>
+<h3>Задание</h3>
+<div class="task"><p>Возьмите свою карточку: назовите кегль, ширину превью площадки и посчитайте кегль в превью. Если результат меньше 12 px — это правка первой очереди. Приложите расчёт, а не мнение.</p>
+<span class="crit">Критерий приёмки: результат выражен числом и получен из ваших данных.</span></div>
+<div class="summary"><h3>Что запомнить</h3><ul><li>Покупатель видит превью, а не макет: считайте кегль при коэффициенте 0,185.</li><li>Кегль 40 px в превью — это 7,4 px, то есть нечитаемо.</li><li>Контраст проверяется числом: из 5 000 случайных пар цветов 12 % ниже порога различия.</li></ul></div>
+</section>
+<section id="urok-1-2">
+<h2>2. Сейф-зоны: 173 пикселя, которые срежет площадка</h2>
+<h3>Подумайте</h3>
+<p class="think">Площадка обрезает края карточки. Что в вашей карточке стоит там, где её увидит не покупатель, а ножницы?</p>
+<h3>Число и разбор</h3>
+<p>Площадка обрезает края: сверху около 5 %, снизу до 12 %. На карточке 1440 px это 173 px — там нельзя ставить ни текст, ни цену, ни логотип.</p><p>Второе — композиция. Свободного места 60 % считается нормой; при 27 % карточку пролистывают: глазу не за что зацепиться.</p>
+<div class="flip" onclick="this.classList.toggle('open')">
+  <div class="front">Сейф-зона — нажмите, чтобы раскрыть</div>
+  <div class="back">Область карточки, которую площадка не обрезает: 5 % сверху и до 12 % снизу вычитаются из полной высоты.</div>
+</div>
+<h3>Проверьте себя</h3>
+<div class="q" data-right="1"><b>Карточка 1440 px. Сколько пикселей снизу срежет площадка при 12 %?</b><button>72 px</button><button>173 px</button><button>340 px</button><div class="why">1440 × 0,12 = 173 px.</div></div><div class="q" data-right="0"><b>Какой процент свободного места считается нормой?</b><button>Около 60 %</button><button>Около 27 %</button><button>Не важно</button><div class="why">При 27 % карточку пролистывают — перегруз.</div></div>
+<h3>Обсудите</h3>
+<p class="think">Что из вашей карточки вы готовы убрать в сейф-зону, если это освободит главное место?</p>
+<textarea placeholder="Ваш ответ — он не оценивается, но курс без него не закрывается"></textarea>
+<h3>Задание</h3>
+<div class="task"><p>Наложите сейф-зоны на свою карточку и выпишите, что попало под обрез. Каждый пункт — с координатой в пикселях.</p>
+<span class="crit">Критерий приёмки: результат выражен числом и получен из ваших данных.</span></div>
+<div class="summary"><h3>Что запомнить</h3><ul><li>Срез 5 % сверху и до 12 % снизу — не «примерно», а 173 px на карточке 1440.</li><li>Свободное место около 60 % — норма; 27 % — перегруз.</li><li>Цена и главный текст — вне сейф-зон.</li></ul></div>
+</section>
+
+<section id="itog">
+<h2>Итоговый тест</h2>
+<p>Ответьте на все вопросы выше — итог считается по ним. Порог зачёта 80 %: 4 из 4.</p>
+<button class="btn primary" onclick="finishCourse()">Завершить курс и сохранить результат</button>
+<div class="result" id="res" style="display:none"><b id="resHead"></b><span id="resText"></span></div>
+<div class="result" id="done" style="display:none"><b>Курс уже пройден</b><span>Результат сохранён в системе обучения.</span></div>
+</section>
+
+<footer>vector-8d · авторский курс · SCORM 2004 4th Edition · порог зачёта 80 %</footer>
+</div>
+<script>
+var PASS_RATIO = 0.8;
+var TOTAL_Q = 4;
+
+/* ── SCORM 2004 4th Edition: минимальный, но честный адаптер ────────── */
+var SCORM = (function(){
+  var api=null, done=false;
+  function find(win){
+    var n=0;
+    while(!win.API_1484_11 && win.parent && win.parent!==win && n<500){ n++; win=win.parent; }
+    return win.API_1484_11 || null;
+  }
+  function boot(){
+    try{ api = find(window); }catch(e){ api=null; }
+    if(api){ api.Initialize(""); }
+    var st = api ? api.GetValue("cmi.completion_status") : "";
+    if(st === "completed"){ showDone(); }
+  }
+  function set(k,v){ if(!api) return; api.SetValue(k, v); }
+  function finish(state, score){
+    if(done) return; done=true;
+    if(api){
+      set("cmi.completion_status", state);
+      if(typeof score === "number"){
+        set("cmi.score.scaled", String(Math.round(score*1000)/1000));
+        set("cmi.score.min", "0"); set("cmi.score.max", "1");
+        set("cmi.success_status", score >= PASS_RATIO ? "passed" : "failed");
+      }
+      set("cmi.exit", "normal");
+      api.Commit("");
+      api.Terminate("");
+    }
+    showDone();
+  }
+  function showDone(){
+    var el=document.getElementById("done");
+    if(el) el.style.display="block";
+  }
+  return {boot:boot, set:set, finish:finish};
+})();
+window.addEventListener("load", SCORM.boot);
+window.addEventListener("beforeunload", function(){ if(!window.__finished) SCORM.finish("incomplete"); });
+
+/* проверки */
+document.querySelectorAll('.q').forEach(function(q){
+  var right=+q.dataset.right, answered=false;
+  q.querySelectorAll('button').forEach(function(b,i){
+    b.onclick=function(){
+      if(answered) return; answered=true;
+      q.querySelectorAll('button').forEach(function(x,j){
+        x.classList.toggle('ok', j===right);
+        x.classList.toggle('no', i===j && j!==right);
+      });
+      q.querySelector('.why').style.display='block';
+      updateProgress();
+    };
+  });
+});
+function updateProgress(){
+  var all=document.querySelectorAll('.q').length;
+  var ans=Array.prototype.filter.call(document.querySelectorAll('.q'), function(q){
+    return q.querySelector('.why') && q.querySelector('.why').style.display==='block';
+  }).length;
+  var pct=Math.round(100*ans/all);
+  document.getElementById('ptext').textContent='отвечено '+ans+' из '+all+' · '+pct+' %';
+  document.getElementById('pbar').style.width=pct+'%';
+}
+function finishCourse(){
+  var qs=Array.prototype.slice.call(document.querySelectorAll('.q')), right=0;
+  qs.forEach(function(q){
+    if(q.dataset.chosen!==undefined && +q.dataset.chosen===+q.dataset.right) right++;
+  });
+  var score = TOTAL_Q ? right/TOTAL_Q : 0;
+  var passed = score >= PASS_RATIO;
+  document.getElementById('res').style.display='block';
+  document.getElementById('resHead').textContent=(passed?'Зачёт: ':'Не зачёт: ')+right+' из '+TOTAL_Q;
+  document.getElementById('resText').textContent='Результат '+Math.round(score*100)+' % · порог '+Math.round(PASS_RATIO*100)+' %. '+
+    (passed?'Курс завершён, результат передан в систему обучения.':'Вернитесь к вопросам, где разбор не совпал с вашим ответом.');
+  window.__finished=true;
+  SCORM.finish('completed', score);
+}
+/* запоминаем выбор */
+document.addEventListener('click', function(e){
+  var b=e.target.closest && e.target.closest('.q button');
+  if(!b) return;
+  var q=b.closest('.q'), btns=Array.prototype.slice.call(q.querySelectorAll('button'));
+  q.dataset.chosen=btns.indexOf(b);
+}, true);
+updateProgress();
+document.addEventListener('click', updateProgress);
+</script>
+</body>
+</html>

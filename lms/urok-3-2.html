@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шесть статей юнита и вердикт с числом — урок</title>
+<meta name="description" content="Юнит считается по шести статьям: закупка, логистика с учётом выкупа, комиссия, реклама, хранение, возвраты. Пропущенная статья — не «мелочь», а пригов">
+<meta property="og:title" content="Шесть статей юнита и вердикт с числом — урок">
+<meta property="og:description" content="Юнит считается по шести статьям: закупка, логистика с учётом выкупа, комиссия, реклама, хранение, возвраты. Пропущенная статья — не «мелочь», а пригов">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181d'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23e9b44c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="brand" href="../index.html">vector-8d · учим числами</a><div class="langs"><a href="../index.html" hreflang="ru" aria-current="page">Русский</a><a href="../en/index.html" hreflang="en">English</a></div></div>
+<p class="tag">Экономика · урок 3-2 · 10 минут</p>
+<h1>Шесть статей юнита и вердикт с числом</h1>
+<h2>Подумайте</h2>
+<p class="think">Сколько статей расхода вы учитываете, когда говорите «маржа 30 %»? Если меньше шести — одна из них уже съела вашу маржу.</p>
+<h2>Число и разбор</h2>
+<p>Юнит считается по шести статьям: закупка, логистика с учётом выкупа, комиссия, реклама, хранение, возвраты. Пропущенная статья — не «мелочь», а приговор: товар уходит в минус на третьем месяце.</p><p>Дальше — предел скидки: до какого уровня можно снижать цену, не уходя в минус.</p><p>Вердикт формулируется числом: «при такой цене и таком выкупе маржа X ₽ на единицу, окупаемость N месяцев». Если N больше горизонта — «не идти».</p>
+<div class="flip" onclick="this.classList.toggle('open')">
+<div class="front">Предел скидки — нажмите, чтобы раскрыть</div>
+<div class="back">Цена, ниже которой каждая продажа приносит убыток. Считается после логистики, комиссии и возвратов.</div>
+</div>
+<h2>Проверьте себя</h2>
+<div class="q" data-right="1"><b>1. Сколько статей в юните мы считаем?</b><button>Три</button><button>Шесть</button><button>Десять</button><div class="why">Закупка, логистика, комиссия, реклама, хранение, возвраты.</div></div><div class="q" data-right="1"><b>2. Что такое предел скидки?</b><button>Максимальная скидка конкурента</button><button>Цена, ниже которой товар уходит в минус</button><button>Скидка от площадки</button><div class="why">Это граница, за которой каждая продажа приносит убыток.</div></div>
+<h2>Обсудите</h2>
+<p class="think">Какую статью вы никогда не считали и почему? Что изменится в вердикте, если её добавить?</p>
+<textarea placeholder="Ваш ответ — он не оценивается, но курс без него не закрывается"></textarea>
+<h2>Задание</h2>
+<div class="task"><p>Соберите юнит по шести статьям для своего товара и напишите вердикт одной строкой с числом. Если вердикт «не идти» — это тоже результат.</p><p class="muted">Критерий приёмки: результат выражен числом и получен из ваших данных.</p></div>
+<div class="summary"><h2>Что запомнить</h2><ul><li>Шесть статей: закупка, логистика, комиссия, реклама, хранение, возвраты.</li><li>Предел скидки считается после всех статей, не до них.</li><li>Вердикт — числом: маржа на единицу и срок окупаемости.</li></ul></div>
+<p class="muted" id="p">урок не отмечен</p>
+<p><button class="btn" onclick="done('3-2')">Отметить урок пройденным</button> <a class="btn primary" href="kurs-unit.html">Вернуться к программе курса →</a></p>
+
+<footer>vector-8d · разборы, расчёты и уроки под задачу · <a href="https://t.me/vector8d">написать</a></footer>
+</div>
+<script>var ids=['3-1', '3-2'];
+function done(id){localStorage.setItem('u_'+id,'1');mark();}
+function mark(){var n=ids.filter(function(i){return localStorage.getItem('u_'+i)}).length;document.getElementById('p').textContent='пройдено '+n+' из '+ids.length;}
+document.querySelectorAll('.q').forEach(function(q){var right=+q.dataset.right, answered=false;q.querySelectorAll('button').forEach(function(b,i){b.onclick=function(){if(answered)return;answered=true;q.querySelectorAll('button').forEach(function(x,j){x.classList.toggle('ok', j===right); x.classList.toggle('no', i===j && j!==right);});q.querySelector('.why').style.display='block';};});});
+mark();</script>
+</body>
+</html>

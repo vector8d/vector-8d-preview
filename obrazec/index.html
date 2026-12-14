@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пример отчёта: аудит рутины на своём процессе</title>
+<meta name="description" content="Как выглядит отчёт аудита рутины: карта шагов, объём в месяц, где лежит правило и одна задача первой очереди. Пример на своём процессе, не клиентский кейс.">
+<style>
+  :root{--ink:#12161c;--muted:#5b6673;--line:#e3e6ea;--bg:#fbfaf7;--accent:#b07d24;--card:#fff;--serif:Georgia,"Times New Roman","PT Serif",serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 80px}
+  .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+  h1{font:700 clamp(26px,4.6vw,38px)/1.18 var(--serif);margin:0 0 14px}
+  h2{font:700 21px/1.3 var(--serif);margin:36px 0 10px}
+  p{margin:0 0 14px}
+  .note{background:#fff8e8;border:1px solid #f0dfb8;border-radius:12px;padding:14px 18px;color:#6b5322;font-size:15px}
+  table{width:100%;border-collapse:collapse;margin:6px 0 16px;font-size:15px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:14px}
+  .num{font-variant-numeric:tabular-nums}
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Пример отчёта</p>
+  <h1>Аудит рутины: как выглядит результат</h1>
+  <p class="note">Это <strong>пример формата на моём собственном процессе</strong>, а не клиентский кейс. Данные — из моего рабочего прохода за три дня. Клиентского аудита пока не было, и я не выдаю этот отчёт за него.</p>
+
+  <h2>1. Вход: три дня, 191 запись, 785 коммитов</h2>
+  <ul>
+    <li>191 запись знаний за 3 дня;</li>
+    <li>785 коммитов, из них 129 трогали записи;</li>
+    <li>в таких коммитах — 8,5 файла;</li>
+    <li>50 навыков, 135 проб, 227 проходов.</li>
+  </ul>
+
+  <h2>2. Шесть шагов; у трёх правило живёт в голове</h2>
+  <table>
+    <tr><th>Шаг</th><th>Сколько раз</th><th>Где лежит правило</th></tr>
+    <tr><td>Запись по уроку</td><td class="num">191</td><td><strong>в голове:</strong> что писать в «что поняла»</td></tr>
+    <tr><td>Обновление индексов</td><td class="num">191</td><td>в файле: схема записи</td></tr>
+    <tr><td>Проба под урок</td><td class="num">135</td><td><strong>в голове:</strong> какую пробу собрать</td></tr>
+    <tr><td>Проверки перед коммитом</td><td class="num">227</td><td>в файле: чекеры</td></tr>
+    <tr><td>Коммит</td><td class="num">785</td><td>в файле: формат сообщения</td></tr>
+  </table>
+
+  <h2>3. 191 запись за 3 дня — 63,7 в день; 95,5 часа руками</h2>
+  <p>191 запись за три дня — 63,7 в день. По 30 минут на запись это <strong>95,5 часа</strong> ручной работы: столько заняло бы то же самое руками.</p>
+
+  <h2>4. 5 правил из 8 — в файлах; система готова на 62%</h2>
+  <p><strong>В файлах:</strong> порядок прохода, список проверок, правила длины ветки, формат записи, чекеры.<br>
+     <strong>В голове:</strong> что писать в «что поняла», где резать лишнее, какую пробу собрать.</p>
+  <p>Система готова на 62 %. Коллега повторит проход по бумаге, но три решения останутся за мной — и именно они дают разброс.</p>
+
+  <h2>5. Первая очередь — «что поняла»: 191 повтор без файла</h2>
+  <p><strong>«Что писать в „что поняла“» — 191 повтор.</strong> Самое частое решение, у которого нет файла. Что сделать: шаблон из трёх вопросов и один пример. Что даст: правило переедет из головы в файл, доля «в файле» вырастет с 5 из 8 до 6 из 8.</p>
+
+  <h2>6. Три решения остаются человеку — их не автоматизировать</h2>
+  <p>Решать, что в уроке главное, а что пересказ; выбирать, какая проба честна; говорить «нет» публикации и деньгам без слова Романа. Эти три решения не автоматизируются — они и есть работа.</p>
+
+  <h2>7. Цена доступа — обучение, а не аккаунты</h2>
+  <p>Результат нужен мне одной, внешних получателей нет; аккаунтов не требуется; коллеге нужен доступ к репозиторию и 40 минут объяснений. <strong>Цена доступа — обучение.</strong></p>
+
+  <footer>
+    <p><a href="../">← На главную</a> · Разбор рутины · vector-8d.org</p>
+    <p>Каждое число в отчёте пересчитывается: к нему приложена таблица.</p>
+  </footer>
+</div>
+</body>
+</html>

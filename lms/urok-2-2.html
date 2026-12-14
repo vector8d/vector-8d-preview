@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сколько нужно просмотров, чтобы A/B что-то доказал — урок</title>
+<meta name="description" content="Сравнение 0,5 % против 0,6 % при мощности 80 % требует около 85 864 просмотров на вариант. При 1 000 в день это 86 дней.">
+<meta property="og:title" content="Сколько нужно просмотров, чтобы A/B что-то доказал — урок">
+<meta property="og:description" content="Сравнение 0,5 % против 0,6 % при мощности 80 % требует около 85 864 просмотров на вариант. При 1 000 в день это 86 дней.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181d'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23e9b44c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="brand" href="../index.html">vector-8d · учим числами</a><div class="langs"><a href="../index.html" hreflang="ru" aria-current="page">Русский</a><a href="../en/index.html" hreflang="en">English</a></div></div>
+<p class="tag">Маркетплейсы · урок 2-2 · 9 минут</p>
+<h1>Сколько нужно просмотров, чтобы A/B что-то доказал</h1>
+<h2>Подумайте</h2>
+<p class="think">Вы поменяли фото и получили +0,2 % конверсии. Как понять, что это улучшение, а не совпадение?</p>
+<h2>Число и разбор</h2>
+<p>Сравнение 0,5 % против 0,6 % при мощности 80 % требует около 85 864 просмотров на вариант. При 1 000 в день это 86 дней.</p><p>Правило: сначала считаем выборку, потом включаем тест. Иначе «победитель» окажется шумом, а деньги уйдут на решение, которого нет.</p>
+<div class="flip" onclick="this.classList.toggle('open')">
+<div class="front">Мощность теста — нажмите, чтобы раскрыть</div>
+<div class="back">Вероятность заметить реальную разницу, если она есть. 80 % — рабочий минимум, и он задаёт нужный объём выборки.</div>
+</div>
+<h2>Проверьте себя</h2>
+<div class="q" data-right="1"><b>1. Сколько просмотров на вариант нужно для 0,5 % против 0,6 % при мощности 80 %?</b><button>Около 8 500</button><button>Около 85 000</button><button>Около 850</button><div class="why">Порядка 85 864 на вариант — иначе разница не отличима от шума.</div></div><div class="q" data-right="1"><b>2. Что делать, если трафика не хватает?</b><button>Запустить тест всё равно</button><button>Тестировать то, что видно сразу, или решать расчётом</button><button>Увеличить ставку</button><div class="why">Тест без выборки — самообман; лучше решение по расчёту.</div></div>
+<h2>Обсудите</h2>
+<p class="think">Что вы сможете проверить при своём трафике за две недели — и стоит ли верить такому результату?</p>
+<textarea placeholder="Ваш ответ — он не оценивается, но курс без него не закрывается"></textarea>
+<h2>Задание</h2>
+<div class="task"><p>Посчитайте, сколько дней займёт ваш A/B при вашем трафике. Если больше 30 дней — назовите, что будете тестировать вместо конверсии.</p><p class="muted">Критерий приёмки: результат выражен числом и получен из ваших данных.</p></div>
+<div class="summary"><h2>Что запомнить</h2><ul><li>Для 0,5 % против 0,6 % нужно ~85 864 просмотра на вариант.</li><li>Сначала выборка, потом тест — не наоборот.</li><li>Нет трафика — тестируйте цену, фото, заголовок или решайте расчётом.</li></ul></div>
+<p class="muted" id="p">урок не отмечен</p>
+<p><button class="btn" onclick="done('2-2')">Отметить урок пройденным</button> <a class="btn primary" href="kurs-voronka.html">Вернуться к программе курса →</a></p>
+
+<footer>vector-8d · разборы, расчёты и уроки под задачу · <a href="https://t.me/vector8d">написать</a></footer>
+</div>
+<script>var ids=['2-1', '2-2'];
+function done(id){localStorage.setItem('u_'+id,'1');mark();}
+function mark(){var n=ids.filter(function(i){return localStorage.getItem('u_'+i)}).length;document.getElementById('p').textContent='пройдено '+n+' из '+ids.length;}
+document.querySelectorAll('.q').forEach(function(q){var right=+q.dataset.right, answered=false;q.querySelectorAll('button').forEach(function(b,i){b.onclick=function(){if(answered)return;answered=true;q.querySelectorAll('button').forEach(function(x,j){x.classList.toggle('ok', j===right); x.classList.toggle('no', i===j && j!==right);});q.querySelector('.why').style.display='block';};});});
+mark();</script>
+</body>
+</html>

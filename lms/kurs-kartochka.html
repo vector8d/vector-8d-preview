@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карточка товара: почему не покупают — программа курса</title>
+<meta name="description" content="Не «дизайн плохой», а кегль в превью 7 пикселей и плашка цены, которую срезает площадка.">
+<meta property="og:title" content="Карточка товара: почему не покупают — программа курса">
+<meta property="og:description" content="Не «дизайн плохой», а кегль в превью 7 пикселей и плашка цены, которую срезает площадка.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181d'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23e9b44c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="brand" href="../index.html">vector-8d · учим числами</a><div class="langs"><a href="../index.html" hreflang="ru" aria-current="page">Русский</a><a href="../en/index.html" hreflang="en">English</a></div></div>
+<div class="hero">
+<p class="tag">Маркетплейсы</p>
+<h1>Карточка товара: почему не покупают</h1>
+<p class="lead">Не «дизайн плохой», а кегль в превью 7 пикселей и плашка цены, которую срезает площадка.</p>
+<div class="meta"><span>2 ак. ч.</span><span>раз в год — по мере правок</span><span>2 урока</span></div>
+</div>
+<h2>Цель курса</h2>
+<p>После курса сотрудник проверяет карточку по четырём числам и отличает правку, которая работает, от правки «на вкус».</p>
+<h2>Программа</h2>
+<div class="bar"><i id="bar"></i></div>
+<p class="muted" id="prog">пройдено 0 из 2</p>
+<a class="lesson" href="urok-1-1.html"><span class="n">1-1</span><span class="t" data-k="u_1-1">Кегль в превью: почему 40 пикселей превращаются в 7</span><span class="m">8 мин</span></a><a class="lesson" href="urok-1-2.html"><span class="n">1-2</span><span class="t" data-k="u_1-2">Сейф-зоны: 173 пикселя, которые срежет площадка</span><span class="m">7 мин</span></a>
+<h2>Что нужно для прохождения</h2>
+<ul>
+<li>своя карточка, выгрузка или расчёт — иначе задания будут формальными;</li>
+<li>20–30 минут на урок, включая задание;</li>
+<li>готовность услышать «не идти», если арифметика так скажет.</li>
+</ul>
+<p><a class="btn primary" href="urok-1-1.html">Начать первый урок →</a></p>
+
+<footer>vector-8d · разборы, расчёты и уроки под задачу · <a href="https://t.me/vector8d">написать</a></footer>
+</div>
+<script>(function(){
+ var ids=['1-1', '1-2'];
+ var n=ids.filter(function(i){return localStorage.getItem('u_'+i)}).length;
+ document.getElementById('prog').textContent='пройдено '+n+' из '+ids.length;
+ document.getElementById('bar').style.width=(n/ids.length*100)+'%';
+ ids.forEach(function(i){if(localStorage.getItem('u_'+i)){
+   var el=document.querySelector('[data-k="u_'+i+'"]'); if(el)el.classList.add('done');}});
+})();</script>
+</body>
+</html>
